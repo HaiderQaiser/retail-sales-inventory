@@ -1,0 +1,13 @@
+# Virtual Environment
+.venv/
+venv/
+
+# Raw CSV Data Files (Too large for GitHub)
+data/raw/*.csv
+
+# Jupyter Notebook Checkpoints & Python Cache
+.ipynb_checkpoints/
+__pycache__/
+
+# Snowflake / Environment Secrets
+.env
